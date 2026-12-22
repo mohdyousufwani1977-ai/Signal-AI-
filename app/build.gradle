@@ -1,0 +1,16 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.signalai.debugh"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.signalai.debugh"
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+    }
+}
